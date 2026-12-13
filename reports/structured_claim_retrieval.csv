@@ -1,0 +1,8 @@
+﻿claim_number,claim,query,retrieved_pages,extracted_evidence_units,direct_evidence_found,matching_evidence,matching_pages
+1,Protect account credentials and identities.,AWS customers protecting account credentials and identities,"7, 27, 19, 29, 3",68,True,Protect account credentials and identities.,19
+2,Configure IAM permissions correctly.,AWS customers configuring IAM permissions,"19, 7, 27, 6, 31",65,True,Configure IAM permissions correctly.,19
+3,Secure operating systems and applications where applicable.,AWS customers securing operating systems and applications,"5, 4, 31, 24, 19",64,True,Secure operating systems and applications where applicable.,19
+4,Protect application data.,AWS customers protecting application data,"4, 24, 3, 14, 17",53,False,,
+5,Configure network controls.,AWS customers configuring network controls,"19, 6, 9, 4, 33",56,True,Configure network controls.,19
+6,Enable suitable encryption.,AWS customers enabling encryption,"19, 4, 8, 9, 21",59,True,Enable suitable encryption.,19
+7,Monitor activity and respond to security events.,AWS customers monitoring activity and responding to security events,"12, 19, 13, 28, 6",73,True,Monitor activity and respond to security events.,19

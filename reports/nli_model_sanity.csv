@@ -1,0 +1,5 @@
+test,premise,hypothesis,expected,predicted,entailment,contradiction,neutral,passed
+Direct entailment,A dog is running through a field.,An animal is running outdoors.,entailment,entailment,0.9960933327674866,9.733324259286746e-05,0.0038092390168458223,True
+Paraphrased entailment,The company must configure and manage these services properly to maintain security.,The company is responsible for configuring and managing its services.,entailment,entailment,0.9904199242591858,0.00017547131574247032,0.009404673241078854,True
+Neutral evidence,AWS CloudTrail records AWS account and API activities for monitoring.,Customers must protect application data.,neutral,neutral,0.026366427540779114,0.0008971737697720528,0.9727363586425781,True
+Direct contradiction,Security groups allow only permitted network connections.,Security groups allow every network connection.,contradiction,contradiction,0.0008174092508852482,0.998188316822052,0.0009943625191226602,True

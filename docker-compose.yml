@@ -1,0 +1,23 @@
+
+services:
+  intellidocs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: intellidocs-ai
+
+    ports:
+      - "8501:8501"
+
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+      HF_HUB_DISABLE_XET: "1"
+
+    volumes:
+      - ./data:/app/data
+
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+    restart: unless-stopped

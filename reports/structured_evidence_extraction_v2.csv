@@ -1,0 +1,41 @@
+﻿page,source,document_id,heading,section_type,evidence_type,evidence
+19,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,Cloud security in AWS follows a
+19,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,.
+19,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"AWS is responsible for security of the underlying cloud infrastructure, while customers are responsible for security of what they configure and place in the cloud."
+19,Case_Study_Diya.pdf,case_study_diya,AWS Responsibilities,AWS RESPONSIBILITIES,SENTENCE,Physical data centers and facilities.
+19,Case_Study_Diya.pdf,case_study_diya,AWS Responsibilities,AWS RESPONSIBILITIES,SENTENCE,Underlying hardware and infrastructure.
+19,Case_Study_Diya.pdf,case_study_diya,AWS Responsibilities,AWS RESPONSIBILITIES,SENTENCE,Core infrastructure supporting AWS services.
+19,Case_Study_Diya.pdf,case_study_diya,AWS Responsibilities,AWS RESPONSIBILITIES,SENTENCE,Security of the cloud platform itself.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,SENTENCE,Protect account credentials and identities.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,SENTENCE,Configure IAM permissions correctly.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,SENTENCE,Secure operating systems and applications where applicable.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,SENTENCE,Protect application data.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,SENTENCE,Configure network controls.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,SENTENCE,Enable suitable encryption.
+19,Case_Study_Diya.pdf,case_study_diya,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,BULLET_OR_SECTION_TEXT,Monitor activity and respond to security events.
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,"Cloud security management is an important part of modern cloud computing because organizations depend on cloud platforms to store data, run applications, and provide online services."
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,"AWS offers several security services such as IAM, MFA, encryption, VPC, Security Groups, CloudTrail, and CloudWatch to help protect cloud resources."
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,The case study shows that effective cloud security requires multiple layers of protection.
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,"IAM controls user access and permissions, while MFA provides additional protection against stolen passwords."
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,"Encryption protects sensitive data, and network controls help prevent unauthorized access."
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,"CloudTrail and CloudWatch support monitoring, detection, and investigation of suspicious activities."
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,"Backup and disaster recovery are also essential because data can be lost due to cyberattacks, accidental deletion, system failures, or service disruptions."
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,Regular backups and recovery testing help organizations restore important information and maintain business operations.
+31,Case_Study_Diya.pdf,case_study_diya,CONCLUSION,GENERAL,SENTENCE,The AWS
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"explains that AWS is responsible for securing the underlying cloud infrastructure, while customers are responsible for securing their own data, applications, permissions, and configurations."
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"Therefore, organizations must properly manage their cloud environments."
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"Common security risks include data breaches, credential theft, misconfigurations, insider threats, application vulnerabilities, compliance issues, and DDoS attacks."
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,Employee awareness and regular training can also reduce risks from phishing and other social-engineering attacks.
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"In conclusion, cloud security is a continuous process rather than a one-time activity."
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"Organizations should regularly monitor systems, review permissions, perform security assessments, maintain backups, train employees, and update security measures."
+31,Case_Study_Diya.pdf,case_study_diya,Shared Responsibility Model,SHARED RESPONSIBILITY CONTEXT,SENTENCE,"By combining technology, access control, encryption, monitoring, backup, governance, and employee awareness, organizations can reduce risks and build a secure and reliable cloud environment."
+17,Case_Study_Diya.pdf,case_study_diya,ISO/IEC 27001,GENERAL,SENTENCE,ISO/IEC 27001 is an international standard for Information Security Management Systems (ISMS).
+17,Case_Study_Diya.pdf,case_study_diya,ISO/IEC 27001,GENERAL,SENTENCE,It provides a structured approach for managing information security risks and implementing appropriate controls.
+17,Case_Study_Diya.pdf,case_study_diya,SOC 2,GENERAL,SENTENCE,"SOC 2 evaluates controls associated with areas such as security, availability, confidentiality, processing integrity and privacy."
+17,Case_Study_Diya.pdf,case_study_diya,SOC 2,GENERAL,SENTENCE,Organizations may use relevant reports and evidence to assess service-provider controls as part of their own risk-management activities.
+17,Case_Study_Diya.pdf,case_study_diya,GDPR,GENERAL,SENTENCE,The General Data Protection Regulation is a European Union regulation concerning the protection and privacy of personal data.
+17,Case_Study_Diya.pdf,case_study_diya,GDPR,GENERAL,SENTENCE,Organizations using cloud services for personal information must consider applicable privacy requirements and implement appropriate technical and organizational safeguards.
+17,Case_Study_Diya.pdf,case_study_diya,HIPAA,GENERAL,SENTENCE,HIPAA is a United States law that includes requirements for protecting certain health information.
+17,Case_Study_Diya.pdf,case_study_diya,HIPAA,GENERAL,SENTENCE,"AWS can support workloads in regulated healthcare environments, but customers remain responsible for their own applicable obligations and secure configuration."
+17,Case_Study_Diya.pdf,case_study_diya,Audit Processes,GENERAL,SENTENCE,"A cloud security audit examines whether security controls are properly designed, implemented and operating as intended."
+17,Case_Study_Diya.pdf,case_study_diya,Audit Processes,GENERAL,SENTENCE,"Audits can be internal, external, compliance-driven or risk-based."

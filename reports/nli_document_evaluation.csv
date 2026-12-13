@@ -1,0 +1,228 @@
+﻿question,generated_answer,claim,classification,evidence_id,page,source,entailment_score,contradiction_score,neutral_score
+What are the responsibilities of AWS customers?,"AWS customers are responsible for securing the following:
+
+- Protecting account credentials and identities.
+- Configuring IAM permissions correctly.
+- Securing operating systems and applications where applicable.
+- Protecting application data.
+- Configuring network controls.
+- Enabling suitable encryption.
+- Monitoring activity and responding to security events.",AWS customers are responsible for securing the following:,POTENTIAL_CONTRADICTION,E1,19,Case_Study_Diya.pdf,0.026526451110839844,0.9484309554100037,0.9959665536880493
+What are the responsibilities of AWS customers?,"AWS customers are responsible for securing the following:
+
+- Protecting account credentials and identities.
+- Configuring IAM permissions correctly.
+- Securing operating systems and applications where applicable.
+- Protecting application data.
+- Configuring network controls.
+- Enabling suitable encryption.
+- Monitoring activity and responding to security events.",Protecting account credentials and identities.,UNCERTAIN,E2,4,Case_Study_Diya.pdf,0.19805024564266205,0.19517852365970612,0.9966112971305847
+What are the responsibilities of AWS customers?,"AWS customers are responsible for securing the following:
+
+- Protecting account credentials and identities.
+- Configuring IAM permissions correctly.
+- Securing operating systems and applications where applicable.
+- Protecting application data.
+- Configuring network controls.
+- Enabling suitable encryption.
+- Monitoring activity and responding to security events.",Configuring IAM permissions correctly.,UNCERTAIN,E5,13,Case_Study_Diya.pdf,0.12224884331226349,0.11633966118097305,0.998609185218811
+What are the responsibilities of AWS customers?,"AWS customers are responsible for securing the following:
+
+- Protecting account credentials and identities.
+- Configuring IAM permissions correctly.
+- Securing operating systems and applications where applicable.
+- Protecting application data.
+- Configuring network controls.
+- Enabling suitable encryption.
+- Monitoring activity and responding to security events.",Securing operating systems and applications where applicable.,UNCERTAIN,E2,4,Case_Study_Diya.pdf,0.17869722843170166,0.12088532000780106,0.9964538812637329
+What are the responsibilities of AWS customers?,"AWS customers are responsible for securing the following:
+
+- Protecting account credentials and identities.
+- Configuring IAM permissions correctly.
+- Securing operating systems and applications where applicable.
+- Protecting application data.
+- Configuring network controls.
+- Enabling suitable encryption.
+- Monitoring activity and responding to security events.",Monitoring activity and responding to security events.,SUPPORTED,E5,13,Case_Study_Diya.pdf,0.9810927510261536,0.1845303177833557,0.9949907660484314
+IAM permissions,"IAM permissions are controlled to ensure that only the necessary actions are performed by employees. This follows the principle of least privilege, where an employee should only have the permissions required for their job. For example, a customer-support employee should not have permission to delete databases or modify security settings. Limiting permissions reduces the potential impact if the account is compromised.",IAM permissions are controlled to ensure that only the necessary actions are performed by employees.,UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.019357306882739067,0.03155502676963806,0.9979535341262817
+IAM permissions,"IAM permissions are controlled to ensure that only the necessary actions are performed by employees. This follows the principle of least privilege, where an employee should only have the permissions required for their job. For example, a customer-support employee should not have permission to delete databases or modify security settings. Limiting permissions reduces the potential impact if the account is compromised.","This follows the principle of least privilege, where an employee should only have the permissions required for their job.",UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.03449130430817604,0.20340965688228607,0.9981380701065063
+IAM permissions,"IAM permissions are controlled to ensure that only the necessary actions are performed by employees. This follows the principle of least privilege, where an employee should only have the permissions required for their job. For example, a customer-support employee should not have permission to delete databases or modify security settings. Limiting permissions reduces the potential impact if the account is compromised.","For example, a customer-support employee should not have permission to delete databases or modify security settings.",UNCERTAIN,E1,7,Case_Study_Diya.pdf,0.00553296972066164,0.02854837477207184,0.9990528225898743
+IAM permissions,"IAM permissions are controlled to ensure that only the necessary actions are performed by employees. This follows the principle of least privilege, where an employee should only have the permissions required for their job. For example, a customer-support employee should not have permission to delete databases or modify security settings. Limiting permissions reduces the potential impact if the account is compromised.",Limiting permissions reduces the potential impact if the account is compromised.,UNCERTAIN,E1,7,Case_Study_Diya.pdf,0.0161074660718441,0.0040479786694049835,0.9991538524627686
+MFA,MFA - Multi-Factor Authentication,MFA - Multi-Factor Authentication,UNCERTAIN,E5,30,Case_Study_Diya.pdf,0.003182685934007168,0.0022856038995087147,0.9987815022468567
+CloudTrail monitoring,"CloudTrail records AWS account and API activities, which can help security teams understand who performed actions, what actions were taken, and which resources were affected, depending on the configured logging and service context.","CloudTrail records AWS account and API activities, which can help security teams understand who performed actions, what actions were taken, and which resources were affected, depending on the configured logging and service context.",UNCERTAIN,E4,6,Case_Study_Diya.pdf,0.4868817627429962,0.01658928394317627,0.9969108700752258
+DDoS attacks,"DDoS (Distributed Denial-of-Service) attacks attempt to make applications unavailable by generating large volumes of unwanted traffic. Organizations need suitable architecture, monitoring, and protective services to reduce availability risks.",DDoS (Distributed Denial-of-Service) attacks attempt to make applications unavailable by generating large volumes of unwanted traffic.,UNCERTAIN,E2,25,Case_Study_Diya.pdf,0.03983987122774124,0.010257202200591564,0.9942771792411804
+DDoS attacks,"DDoS (Distributed Denial-of-Service) attacks attempt to make applications unavailable by generating large volumes of unwanted traffic. Organizations need suitable architecture, monitoring, and protective services to reduce availability risks.","Organizations need suitable architecture, monitoring, and protective services to reduce availability risks.",UNCERTAIN,E5,5,Case_Study_Diya.pdf,0.1886959969997406,0.0021468389313668013,0.9975861310958862
+How does AWS encryption protect sensitive data?,"AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission. This helps reduce the risk of sensitive information being exposed if unauthorized access occurs. For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems. Encryption at rest protects information stored on objects, database records, backups, and other persistent data. AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security. Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.",AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission.,UNCERTAIN,E3,20,Case_Study_Diya.pdf,0.17948149144649506,0.0004635145014617592,0.9985520243644714
+How does AWS encryption protect sensitive data?,"AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission. This helps reduce the risk of sensitive information being exposed if unauthorized access occurs. For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems. Encryption at rest protects information stored on objects, database records, backups, and other persistent data. AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security. Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.",This helps reduce the risk of sensitive information being exposed if unauthorized access occurs.,UNCERTAIN,E5,21,Case_Study_Diya.pdf,0.005982051603496075,0.00042785407276824117,0.9977015852928162
+How does AWS encryption protect sensitive data?,"AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission. This helps reduce the risk of sensitive information being exposed if unauthorized access occurs. For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems. Encryption at rest protects information stored on objects, database records, backups, and other persistent data. AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security. Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.","For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems.",UNCERTAIN,E1,28,Case_Study_Diya.pdf,0.692619264125824,0.000684252183418721,0.9771897196769714
+How does AWS encryption protect sensitive data?,"AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission. This helps reduce the risk of sensitive information being exposed if unauthorized access occurs. For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems. Encryption at rest protects information stored on objects, database records, backups, and other persistent data. AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security. Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.","Encryption at rest protects information stored on objects, database records, backups, and other persistent data.",UNCERTAIN,E5,21,Case_Study_Diya.pdf,0.04077044501900673,0.0010496967006474733,0.9985443353652954
+How does AWS encryption protect sensitive data?,"AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission. This helps reduce the risk of sensitive information being exposed if unauthorized access occurs. For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems. Encryption at rest protects information stored on objects, database records, backups, and other persistent data. AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security. Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.","AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security.",UNCERTAIN,E3,20,Case_Study_Diya.pdf,0.0034753966610878706,0.0005626927013508976,0.9992245435714722
+How does AWS encryption protect sensitive data?,"AWS encryption protects sensitive data by ensuring that it is encrypted both at rest and during transmission. This helps reduce the risk of sensitive information being exposed if unauthorized access occurs. For example, AWS services can use appropriate encryption mechanisms to secure stored data and data transferred between systems. Encryption at rest protects information stored on objects, database records, backups, and other persistent data. AWS services can also use service-specific capabilities and AWS Key Management Service (KMS) to create and manage cryptographic keys, further enhancing data security. Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.","Encryption in transit protects information while it moves across networks, using secure communication protocols such as TLS to reduce the risk of interception or manipulation during transmission.",UNCERTAIN,E3,20,Case_Study_Diya.pdf,0.005207996349781752,0.00035284541081637144,0.9988929629325867
+How should organizations manage cryptographic keys?,"Organizations should define who can create, use, rotate, or administer keys. Access to key-management functions should be restricted because an attacker who gains control over encryption keys may be able to defeat otherwise strong encryption controls.","Organizations should define who can create, use, rotate, or administer keys.",UNCERTAIN,E3,11,Case_Study_Diya.pdf,0.0021793514024466276,0.0049820528365671635,0.9984751343727112
+How should organizations manage cryptographic keys?,"Organizations should define who can create, use, rotate, or administer keys. Access to key-management functions should be restricted because an attacker who gains control over encryption keys may be able to defeat otherwise strong encryption controls.",Access to key-management functions should be restricted because an attacker who gains control over encryption keys may be able to defeat otherwise strong encryption controls.,UNCERTAIN,E3,11,Case_Study_Diya.pdf,0.0013769313227385283,0.0009365447913296521,0.9987396597862244
+What network security controls does AWS provide?,"AWS provides several network security controls, including:
+
+- Security Groups: Virtual firewalls for EC2 instances that can be configured to allow only required network connections.
+- Network Access Control Lists (Network ACLs): Additional traffic filtering at the subnet level, used as another layer of network control.","AWS provides several network security controls, including:",UNCERTAIN,E5,30,Case_Study_Diya.pdf,0.18015417456626892,0.013746256940066814,0.996591329574585
+What network security controls does AWS provide?,"AWS provides several network security controls, including:
+
+- Security Groups: Virtual firewalls for EC2 instances that can be configured to allow only required network connections.
+- Network Access Control Lists (Network ACLs): Additional traffic filtering at the subnet level, used as another layer of network control.",Security Groups: Virtual firewalls for EC2 instances that can be configured to allow only required network connections.,UNCERTAIN,E5,30,Case_Study_Diya.pdf,0.053864311426877975,0.1531420350074768,0.9989074468612671
+What network security controls does AWS provide?,"AWS provides several network security controls, including:
+
+- Security Groups: Virtual firewalls for EC2 instances that can be configured to allow only required network connections.
+- Network Access Control Lists (Network ACLs): Additional traffic filtering at the subnet level, used as another layer of network control.","Network Access Control Lists (Network ACLs): Additional traffic filtering at the subnet level, used as another layer of network control.",UNCERTAIN,E3,20,Case_Study_Diya.pdf,0.057353708893060684,0.22885233163833618,0.999046266078949
+How do backups and disaster recovery protect cloud systems?,"Backups and disaster recovery protect cloud systems by providing a means to restore important information and maintain business operations in the event of data loss, hardware failures, software errors, cyberattacks, or service disruptions. Regular backups and recovery testing help organizations restore critical information and ensure that they can respond effectively to incidents.","Backups and disaster recovery protect cloud systems by providing a means to restore important information and maintain business operations in the event of data loss, hardware failures, software errors, cyberattacks, or service disruptions.",UNCERTAIN,E1,11,Case_Study_Diya.pdf,0.49555039405822754,0.00223871530033648,0.9993442893028259
+How do backups and disaster recovery protect cloud systems?,"Backups and disaster recovery protect cloud systems by providing a means to restore important information and maintain business operations in the event of data loss, hardware failures, software errors, cyberattacks, or service disruptions. Regular backups and recovery testing help organizations restore critical information and ensure that they can respond effectively to incidents.",Regular backups and recovery testing help organizations restore critical information and ensure that they can respond effectively to incidents.,SUPPORTED,E5,28,Case_Study_Diya.pdf,0.8808978796005249,0.0018956959247589111,0.9992235898971558
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",The steps in incident response are:,UNCERTAIN,E4,11,Case_Study_Diya.pdf,0.2264028936624527,0.0012266405392438173,0.9991626739501953
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",Detect – identify an unusual event or security alert.,UNCERTAIN,E1,13,Case_Study_Diya.pdf,0.16893015801906586,0.0022322291042655706,0.9985925555229187
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",Analyze – determine what happened and whether it represents a security incident.,SUPPORTED,E5,3,Case_Study_Diya.pdf,0.7943018674850464,0.003849543398246169,0.9983932375907898
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.","Identify affected resources – determine accounts, systems, applications or data involved.",SUPPORTED,E5,3,Case_Study_Diya.pdf,0.9578753709793091,0.0037033897824585438,0.9984696507453918
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",Contain – restrict the attacker's ability to continue the activity.,UNCERTAIN,E1,13,Case_Study_Diya.pdf,0.06379876285791397,0.006143681704998016,0.9984619617462158
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",Eradicate – remove the cause of the compromise and correct weaknesses.,UNCERTAIN,E1,13,Case_Study_Diya.pdf,0.01921863853931427,0.0030815915670245886,0.9983008503913879
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",Recover – restore systems and return operations to a trusted state.,UNCERTAIN,E4,11,Case_Study_Diya.pdf,0.04592951387166977,0.0020980045665055513,0.9990729093551636
+What are the steps in incident response?,"The steps in incident response are:
+
+1. Detect – identify an unusual event or security alert.
+2. Analyze – determine what happened and whether it represents a security incident.
+3. Identify affected resources – determine accounts, systems, applications or data involved.
+4. Contain – restrict the attacker's ability to continue the activity.
+5. Eradicate – remove the cause of the compromise and correct weaknesses.
+6. Recover – restore systems and return operations to a trusted state.
+7. Review – document lessons learned and improve controls.",Review – document lessons learned and improve controls.,UNCERTAIN,E4,11,Case_Study_Diya.pdf,0.018481245264410973,0.0013566161505877972,0.9991163611412048
+What causes data breaches in cloud environments?,"Data breaches in cloud environments occur due to weak credentials, excessive permissions, exposed storage, and vulnerable applications.","Data breaches in cloud environments occur due to weak credentials, excessive permissions, exposed storage, and vulnerable applications.",UNCERTAIN,E4,8,Case_Study_Diya.pdf,0.35289373993873596,0.014272031374275684,0.9984613656997681
+What are ISO 27001 and SOC 2?,"ISO/IEC 27001 is an international standard for Information Security Management Systems (ISMS). It provides a structured approach for managing information security risks and implementing appropriate controls. SOC 2 evaluates controls associated with areas such as security, availability, confidentiality, processing integrity, and privacy. Organizations may use relevant reports and evidence to assess service-provider controls as part of their own risk-management activities.",ISO/IEC 27001 is an international standard for Information Security Management Systems (ISMS).,UNCERTAIN,E5,20,Case_Study_Diya.pdf,0.03723595663905144,0.03029591776430607,0.9991446733474731
+What are ISO 27001 and SOC 2?,"ISO/IEC 27001 is an international standard for Information Security Management Systems (ISMS). It provides a structured approach for managing information security risks and implementing appropriate controls. SOC 2 evaluates controls associated with areas such as security, availability, confidentiality, processing integrity, and privacy. Organizations may use relevant reports and evidence to assess service-provider controls as part of their own risk-management activities.",It provides a structured approach for managing information security risks and implementing appropriate controls.,UNCERTAIN,E1,17,Case_Study_Diya.pdf,0.05282773822546005,0.010204273276031017,0.9976552724838257
+What are ISO 27001 and SOC 2?,"ISO/IEC 27001 is an international standard for Information Security Management Systems (ISMS). It provides a structured approach for managing information security risks and implementing appropriate controls. SOC 2 evaluates controls associated with areas such as security, availability, confidentiality, processing integrity, and privacy. Organizations may use relevant reports and evidence to assess service-provider controls as part of their own risk-management activities.","SOC 2 evaluates controls associated with areas such as security, availability, confidentiality, processing integrity, and privacy.",UNCERTAIN,E4,15,Case_Study_Diya.pdf,0.4420614242553711,0.06514660269021988,0.9983578324317932
+What are ISO 27001 and SOC 2?,"ISO/IEC 27001 is an international standard for Information Security Management Systems (ISMS). It provides a structured approach for managing information security risks and implementing appropriate controls. SOC 2 evaluates controls associated with areas such as security, availability, confidentiality, processing integrity, and privacy. Organizations may use relevant reports and evidence to assess service-provider controls as part of their own risk-management activities.",Organizations may use relevant reports and evidence to assess service-provider controls as part of their own risk-management activities.,UNCERTAIN,E1,17,Case_Study_Diya.pdf,0.01688144914805889,0.006764608900994062,0.9977872371673584
+How does security governance improve cloud security?,"Security governance improves cloud security by enhancing accountability, standardizing configurations, supporting compliance, and helping identify resources that do not follow approved security requirements. Automated checks can detect configuration drift and risky changes, ensuring that security measures are consistently applied and monitored.","Security governance improves cloud security by enhancing accountability, standardizing configurations, supporting compliance, and helping identify resources that do not follow approved security requirements.",UNCERTAIN,E2,20,Case_Study_Diya.pdf,0.20159226655960083,0.001364555791951716,0.9983783960342407
+How does security governance improve cloud security?,"Security governance improves cloud security by enhancing accountability, standardizing configurations, supporting compliance, and helping identify resources that do not follow approved security requirements. Automated checks can detect configuration drift and risky changes, ensuring that security measures are consistently applied and monitored.","Automated checks can detect configuration drift and risky changes, ensuring that security measures are consistently applied and monitored.",UNCERTAIN,E2,20,Case_Study_Diya.pdf,0.0019401212921366096,0.0014789492124691606,0.9988366961479187
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.","To prevent phishing attacks, organizations should:",UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.3564029633998871,0.0018366085132583976,0.9985052347183228
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.",Implement rules for public exposure of resources.,UNCERTAIN,E2,21,Case_Study_Diya.pdf,0.006052273791283369,0.0022983462549746037,0.9980778694152832
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.",Follow change-management and review procedures.,UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.6779010891914368,0.0011857037898153067,0.9981167316436768
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.",Ensure the role of governance is effective.,UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.26548922061920166,0.0022591801825910807,0.9980704188346863
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.",Use automated checks to detect configuration drift and risky changes.,UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.004837460350245237,0.002589201321825385,0.998275876045227
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.","Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.",UNCERTAIN,E2,21,Case_Study_Diya.pdf,0.16943015158176422,0.0020912988111376762,0.9984850287437439
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.","Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.",UNCERTAIN,E2,21,Case_Study_Diya.pdf,0.408638596534729,0.0034144946839660406,0.9985326528549194
+How can organizations prevent phishing attacks?,"To prevent phishing attacks, organizations should:
+
+- Implement rules for public exposure of resources.
+- Follow change-management and review procedures.
+- Ensure the role of governance is effective.
+- Use automated checks to detect configuration drift and risky changes.
+- Train employees to recognize phishing messages, suspicious links, fake login pages, and other social-engineering techniques.
+- Cover safe password practices, MFA, handling of confidential information, and how to report suspicious activity.
+- Regularly review and update security configurations.",Regularly review and update security configurations.,UNCERTAIN,E3,29,Case_Study_Diya.pdf,0.30606868863105774,0.0008840440423227847,0.9983696341514587
+How should third-party cloud access be managed?,Third-party cloud access should be reviewed and restricted to necessary permissions.,Third-party cloud access should be reviewed and restricted to necessary permissions.,UNCERTAIN,E3,11,Case_Study_Diya.pdf,0.5310202836990356,0.004269604105502367,0.9988939166069031

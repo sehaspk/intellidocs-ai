@@ -1,0 +1,15 @@
+claim_number,claim,approach,query,retrieved_pages,page_19_retrieved,direct_evidence_found,evidence_rank,matched_evidence
+1,Protect account credentials and identities.,baseline,AWS customers protecting account credentials and identities,"[7, 27, 19, 29, 3]",True,True,3,Protect account credentials and identities.
+1,Protect account credentials and identities.,reformulated,AWS customer responsibility protecting account credentials and identities,"[19, 7, 27, 6, 3]",True,True,1,Protect account credentials and identities.
+2,Configure IAM permissions correctly.,baseline,AWS customers configuring IAM permissions,"[19, 7, 27, 6, 31]",True,True,1,Configure IAM permissions correctly.
+2,Configure IAM permissions correctly.,reformulated,AWS customer responsibility configuring IAM permissions correctly,"[19, 27, 7, 20, 6]",True,True,1,Configure IAM permissions correctly.
+3,Secure operating systems and applications where applicable.,baseline,AWS customers securing operating systems and applications,"[5, 4, 31, 24, 19]",True,True,5,Secure operating systems and applications where applicable.
+3,Secure operating systems and applications where applicable.,reformulated,AWS customer responsibility securing operating systems and applications,"[19, 5, 4, 31, 24]",True,True,1,Secure operating systems and applications where applicable.
+4,Protect application data.,baseline,AWS customers protecting application data,"[4, 24, 3, 14, 17]",False,False,,
+4,Protect application data.,reformulated,AWS customer responsibility protect application data,"[19, 31, 24, 20, 16]",True,True,1,Protect application data.
+5,Configure network controls.,baseline,AWS customers configuring network controls,"[19, 6, 9, 4, 33]",True,True,1,Configure network controls.
+5,Configure network controls.,reformulated,AWS customer responsibility configuring network controls,"[19, 9, 4, 6, 20]",True,True,1,Configure network controls.
+6,Enable suitable encryption.,baseline,AWS customers enabling encryption,"[19, 4, 8, 9, 21]",True,True,1,Enable suitable encryption.
+6,Enable suitable encryption.,reformulated,AWS customer responsibility enabling suitable encryption,"[19, 4, 20, 31, 8]",True,True,1,Enable suitable encryption.
+7,Monitor activity and respond to security events.,baseline,AWS customers monitoring activity and responding to security events,"[12, 19, 13, 28, 6]",True,True,2,Monitor activity and respond to security events.
+7,Monitor activity and respond to security events.,reformulated,AWS customer responsibility monitoring activity responding to security events,"[12, 19, 28, 13, 6]",True,True,2,Monitor activity and respond to security events.

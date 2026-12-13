@@ -1,0 +1,31 @@
+query_number,original_query,approach,search_query,relevant_pages,retrieved_pages,precision_at_5,recall_at_5,mrr,relevant_found
+1,What are the responsibilities of AWS customers?,baseline,What are the responsibilities of AWS customers?,"[4, 19, 24]","[19, 4, 24, 33, 13]",0.6,1.0,1.0,True
+1,What are the responsibilities of AWS customers?,reformulated,AWS Shared Responsibility Model customer responsibilities security of cloud configurations and data,"[4, 19, 24]","[19, 31, 4, 24, 20]",0.6,1.0,1.0,True
+2,IAM permissions,baseline,IAM permissions,"[7, 19, 27, 29, 31]","[7, 27, 29, 19, 31]",1.0,1.0,1.0,True
+2,IAM permissions,reformulated,AWS Identity and Access Management IAM permissions users roles policies least privilege access control,"[7, 19, 27, 29, 31]","[7, 27, 29, 20, 18]",0.6,0.6,1.0,True
+3,MFA,baseline,MFA,"[8, 18, 21, 27, 29, 30]","[27, 21, 29, 8, 30]",1.0,0.8333333333333334,1.0,True
+3,MFA,reformulated,Multi-factor authentication MFA account identity security authentication protection,"[8, 18, 21, 27, 29, 30]","[27, 8, 29, 33, 30]",0.8,0.6666666666666666,1.0,True
+4,CloudTrail monitoring,baseline,CloudTrail monitoring,"[6, 12, 18, 31, 33]","[12, 18, 33, 6, 31]",1.0,1.0,1.0,True
+4,CloudTrail monitoring,reformulated,AWS CloudTrail activity monitoring audit logs security event detection and tracking,"[6, 12, 18, 31, 33]","[12, 18, 28, 13, 2]",0.4,0.4,1.0,True
+5,DDoS attacks,baseline,DDoS attacks,"[5, 15, 25, 31]","[15, 25, 23, 31, 5]",0.8,1.0,1.0,True
+5,DDoS attacks,reformulated,Distributed Denial of Service DDoS attacks network threats and cloud protection,"[5, 15, 25, 31]","[15, 3, 23, 31, 30]",0.4,0.5,1.0,True
+6,How does AWS encryption protect sensitive data?,baseline,How does AWS encryption protect sensitive data?,"[8, 9, 21, 28]","[28, 8, 20, 9, 21]",0.8,1.0,1.0,True
+6,How does AWS encryption protect sensitive data?,reformulated,AWS data encryption sensitive information protection encryption at rest and in transit,"[8, 9, 21, 28]","[8, 28, 21, 9, 19]",0.8,1.0,1.0,True
+7,How should organizations manage cryptographic keys?,baseline,How should organizations manage cryptographic keys?,"[8, 9]","[9, 8, 11, 4, 7]",0.4,1.0,1.0,True
+7,How should organizations manage cryptographic keys?,reformulated,Cryptographic key management AWS Key Management Service KMS key protection rotation and access,"[8, 9]","[8, 9, 4, 18, 1]",0.4,1.0,1.0,True
+8,What network security controls does AWS provide?,baseline,What network security controls does AWS provide?,"[6, 9, 19, 20, 30]","[9, 19, 20, 6, 30]",1.0,1.0,1.0,True
+8,What network security controls does AWS provide?,reformulated,AWS network security controls VPC Security Groups Network ACLs traffic filtering and access,"[6, 9, 19, 20, 30]","[9, 33, 7, 18, 19]",0.4,0.4,1.0,True
+9,How do backups and disaster recovery protect cloud systems?,baseline,How do backups and disaster recovery protect cloud systems?,"[10, 11, 28, 30, 31]","[11, 10, 31, 30, 28]",1.0,1.0,1.0,True
+9,How do backups and disaster recovery protect cloud systems?,reformulated,Cloud backup data recovery disaster recovery business continuity resilience and restoration,"[10, 11, 28, 30, 31]","[10, 11, 31, 18, 13]",0.6,0.6,1.0,True
+10,What are the steps in incident response?,baseline,What are the steps in incident response?,"[13, 23, 29]","[13, 23, 25, 11, 3]",0.4,0.6666666666666666,1.0,True
+10,What are the steps in incident response?,reformulated,Cybersecurity incident response preparation detection analysis containment eradication recovery lessons learned,"[13, 23, 29]","[13, 23, 22, 11, 30]",0.4,0.6666666666666666,1.0,True
+11,What causes data breaches in cloud environments?,baseline,What causes data breaches in cloud environments?,"[14, 23, 25, 31]","[14, 31, 23, 8, 25]",0.8,1.0,1.0,True
+11,What causes data breaches in cloud environments?,reformulated,Cloud data breach causes security misconfiguration exposed storage weak authentication unauthorized access,"[14, 23, 25, 31]","[23, 14, 25, 15, 29]",0.6,0.75,1.0,True
+12,What are ISO 27001 and SOC 2?,baseline,What are ISO 27001 and SOC 2?,[17],"[17, 19, 32, 15, 20]",0.2,1.0,1.0,True
+12,What are ISO 27001 and SOC 2?,reformulated,ISO IEC 27001 and SOC 2 information security standards compliance certification audit requirements,[17],"[17, 32, 2, 16, 18]",0.2,1.0,1.0,True
+13,How does security governance improve cloud security?,baseline,How does security governance improve cloud security?,"[20, 21]","[21, 20, 3, 5, 16]",0.4,1.0,1.0,True
+13,How does security governance improve cloud security?,reformulated,Cloud security governance policies risk management organizational controls compliance and accountability,"[20, 21]","[16, 20, 21, 3, 2]",0.4,1.0,0.5,True
+14,How can organizations prevent phishing attacks?,baseline,How can organizations prevent phishing attacks?,"[21, 31]","[25, 21, 29, 31, 26]",0.4,1.0,0.5,True
+14,How can organizations prevent phishing attacks?,reformulated,Phishing attack prevention awareness email security suspicious links authentication and user protection,"[21, 31]","[25, 30, 21, 26, 31]",0.4,1.0,0.3333333333333333,True
+15,How should third-party cloud access be managed?,baseline,How should third-party cloud access be managed?,"[7, 16]","[16, 7, 11, 24, 9]",0.4,1.0,1.0,True
+15,How should third-party cloud access be managed?,reformulated,Third-party vendor cloud access management IAM permissions external users roles and least privilege,"[7, 16]","[7, 16, 14, 27, 29]",0.4,1.0,1.0,True

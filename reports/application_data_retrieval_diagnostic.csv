@@ -1,0 +1,8 @@
+query,retrieved_pages,page_19_retrieved,direct_evidence_found,matched_evidence
+AWS customers protecting application data,"[4, 24, 3, 14, 17]",False,False,
+AWS customer responsibility protect application data,"[19, 31, 24, 20, 16]",True,True,Protect application data.
+AWS customers responsible for protecting data,"[19, 31, 24, 17, 14]",True,True,Protect application data.
+AWS customer data protection responsibilities,"[19, 20, 24, 31, 13]",True,True,Protect application data.
+How should AWS customers protect their application data?,"[19, 24, 21, 14, 31]",True,True,Protect application data.
+AWS customers securing data and applications,"[6, 24, 31, 4, 19]",True,True,Protect application data.
+Protect application data in the AWS Shared Responsibility Model,"[19, 31, 4, 20, 24]",True,True,Protect application data.

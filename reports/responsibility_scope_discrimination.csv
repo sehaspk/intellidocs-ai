@@ -1,0 +1,23 @@
+﻿expected_section,expected_evidence,strategy,query,evidence_found,evidence_rank,evidence_page,retrieved_heading,retrieved_section,correct_scope
+CUSTOMER RESPONSIBILITIES,Protect account credentials and identities.,BASELINE,AWS Protect account credentials and identities.,True,4,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Protect account credentials and identities.,SCOPE_AWARE,AWS customer responsibility Protect account credentials and identities.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Configure IAM permissions correctly.,BASELINE,AWS Configure IAM permissions correctly.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Configure IAM permissions correctly.,SCOPE_AWARE,AWS customer responsibility Configure IAM permissions correctly.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Secure operating systems and applications where applicable.,BASELINE,AWS Secure operating systems and applications where applicable.,True,3,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Secure operating systems and applications where applicable.,SCOPE_AWARE,AWS customer responsibility Secure operating systems and applications where applicable.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Protect application data.,BASELINE,AWS Protect application data.,True,2,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Protect application data.,SCOPE_AWARE,AWS customer responsibility Protect application data.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Configure network controls.,BASELINE,AWS Configure network controls.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Configure network controls.,SCOPE_AWARE,AWS customer responsibility Configure network controls.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Enable suitable encryption.,BASELINE,AWS Enable suitable encryption.,True,3,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Enable suitable encryption.,SCOPE_AWARE,AWS customer responsibility Enable suitable encryption.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Monitor activity and respond to security events.,BASELINE,AWS Monitor activity and respond to security events.,True,3,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+CUSTOMER RESPONSIBILITIES,Monitor activity and respond to security events.,SCOPE_AWARE,AWS customer responsibility Monitor activity and respond to security events.,True,1,19,Customer Responsibilities,CUSTOMER RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Physical data centers and facilities.,BASELINE,AWS Physical data centers and facilities.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Physical data centers and facilities.,SCOPE_AWARE,AWS responsibility Physical data centers and facilities.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Underlying hardware and infrastructure.,BASELINE,AWS Underlying hardware and infrastructure.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Underlying hardware and infrastructure.,SCOPE_AWARE,AWS responsibility Underlying hardware and infrastructure.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Core infrastructure supporting AWS services.,BASELINE,AWS Core infrastructure supporting AWS services.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Core infrastructure supporting AWS services.,SCOPE_AWARE,AWS responsibility Core infrastructure supporting AWS services.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Security of the cloud platform itself.,BASELINE,AWS Security of the cloud platform itself.,True,2,19,AWS Responsibilities,AWS RESPONSIBILITIES,True
+AWS RESPONSIBILITIES,Security of the cloud platform itself.,SCOPE_AWARE,AWS responsibility Security of the cloud platform itself.,True,1,19,AWS Responsibilities,AWS RESPONSIBILITIES,True

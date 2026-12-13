@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#070A14"
+secondaryBackgroundColor = "#0D1425"
+textColor = "#F8FAFC"
+font = "sans serif"
+
+[client]
+# Hides the Deploy button and developer menu for a cleaner product look.
+toolbarMode = "minimal"
+
+[server]
+# Matches MAX_UPLOAD_SIZE_MB in app.py, so the uploader shows the real limit.
+maxUploadSize = 50
